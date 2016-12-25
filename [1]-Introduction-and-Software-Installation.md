@@ -25,3 +25,9 @@
 
 * http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 * System and Security > System > Advanced System settings > Advanced > Environment Variables > User Variables for ### > New (C:\Program Files\Java\jdk1.8.0_65) > JAVA_HOME (as variable name , make sure all the alphabets are in Capital)
+
+# Installing Android Studio
+
+* https://developer.android.com/studio/index.html
+* System requirements (4GB RAM)
+
