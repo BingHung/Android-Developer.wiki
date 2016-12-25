@@ -8,3 +8,12 @@
 * Building simple application
 * Introduction to game development
 
+# Tools needed
+
+* Android Studio
+* Java JDK 
+* Android Emulator
+* PC with Minimum 4GB RAM
+* Android Device
+
+
