@@ -64,4 +64,23 @@
 
 # How to Create An Android Virtual Device
 
+* AVD Manager > Create Virtual Device > Phone > Nexus 5 ... > Clone Device (RAM ... 1000 MB) > Select Version > Name Our Device 
+* Run faster , allocate more memory ...  
+
 # Android Application Overview
+
+* activity (PER PAGE) 
+ * appearance
+ * logic 
+
+* Plain TextView
+ * Aid Line  
+ * Component Tree
+ * Properties (also can work in TEXT File)
+
+* XML
+ * similar to HTML concept
+ * android:background  = #006699
+
+# Android Manifests
+ * Manage all of your activity and Proper order 
