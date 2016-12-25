@@ -82,5 +82,5 @@
  * similar to HTML concept
  * android:background  = #006699
 
-# Android Manifests
+* Android Manifests
  * Manage all of your activity and Proper order 
