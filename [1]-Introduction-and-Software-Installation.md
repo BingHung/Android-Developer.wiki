@@ -16,4 +16,7 @@
 * PC with Minimum 4GB RAM
 * Android Device
 
+# Prerequisites
 
+* Basic Understanding of Java
+* classes , objects , inheritance concepts
