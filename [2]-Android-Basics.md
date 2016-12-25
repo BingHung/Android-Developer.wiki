@@ -32,3 +32,11 @@
 * AVD Manager (Android Virtual Device)
  * Keep one original ...
  * Run Emulator > Device Chooser >
+
+# Overview Of The Interfaces
+
+# Something to Learn About Android Studio
+
+# How to Create An Android Virtual Device
+
+# Android Application Overview
