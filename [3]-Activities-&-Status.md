@@ -32,6 +32,21 @@
 
 # Building The User Interface (1)
 
+* Start a new project (Empty Activity)
+* TextView
+* TextFields (Email , Password)
+* Button
+
 # Building The User Interface (2)
 
+* TEXT XML
+* pixel -> dp
+* resources > strings.xml
+
 # Building The User Interface Using Java
+
+* extends Activity 
+* relative layout
+ * import android.widget.RelativeLayout;
+ * import android.widget.Button;
+* Java code to design user interface 
