@@ -45,8 +45,22 @@
 
 * Zoom out / Zoom in
  
-
 # Something to Learn About Android Studio
+
+* Shortcut Keys
+ * Help > Default Keymap Reference 
+
+* Theme
+ * File > Settings > Appearance & Behavior > Appearance > Theme > (Darcula , IntelliJ , Windows) > Apply > OK
+
+* Encounter Error Detect 
+ * Console Below (include line numbers)
+
+* Line Number
+ * Right Click On Line and  > Show Line Numbers
+
+* Code Folding 
+ * File > Settings > Editor >  Code Folding > Uncheck all Checkboxes 
 
 # How to Create An Android Virtual Device
 
