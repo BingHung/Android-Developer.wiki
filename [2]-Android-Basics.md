@@ -31,9 +31,20 @@
 
 * AVD Manager (Android Virtual Device)
  * Keep one original ...
- * Run Emulator > Device Chooser >
+ * Run Emulator > Device Chooser 
+ * Test many devices as you can ...(to particular device as many as you wants)
 
 # Overview Of The Interfaces
+
+* Project Explorer
+ * app (manifests(xml) , java(logic) , res(drawable(img), layout(xml-> structure of the app), values(color,dimens,strings,styles)))
+
+* Two way Edit app
+ * [Design] Palette (Layouts , Widgets , ...) -> Drag and Drop
+ * [Text] and Preview ...
+
+* Zoom out / Zoom in
+ 
 
 # Something to Learn About Android Studio
 
