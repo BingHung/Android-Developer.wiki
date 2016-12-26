@@ -37,3 +37,14 @@
  * username.setWidth(px);
 
 # Understanding Layout : Grid Layout 
+
+* open New Project 
+* Palette
+ * GridLayout
+ * Button (row 0 , column 0) -> Text (CENTER)
+ * Button -> Text (LEFT)
+ * Button -> Text (RIGHT)
+ * Button -> Text (RIGHT)
+ * Green Bar to Shift Row and Col
+ * Out of Range not accept in Grid Layout , drop place matter
+ * Span -> Just Drag it
