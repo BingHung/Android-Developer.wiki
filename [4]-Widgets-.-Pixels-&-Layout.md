@@ -28,4 +28,12 @@
 
 # How to Convert DIP to Pixels
 
+* MainActivity.java
+ * import android.context.res.Resources;
+ * import android.util.TypeValue;
+ * using pixel (different devices have different resolution...) -> density independence pixel (DIP)
+ * Resources r = getResources();
+ * int px = (int) TypeValue.applyDimension(TypeValue.COMPLEX_UNIT_DIP,200,r.getDisplayMatrics());
+ * username.setWidth(px);
+
 # Understanding Layout : Grid Layout 
