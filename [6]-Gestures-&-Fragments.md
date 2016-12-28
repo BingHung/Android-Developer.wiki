@@ -1,7 +1,7 @@
 # What are Gestures
 
-// Scroll , Fling , Double Tap , ...
-// implement -> use method to particular interface or class (use implement certain  method from other classes or interfaces)
+* // Scroll , Fling , Double Tap , ...
+* // implement -> use method to particular interface or class (use implement certain  method from other classes or interfaces)
 
 # Gesture App
 
